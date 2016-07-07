@@ -12,3 +12,18 @@ a **persistent usb stick** for any operating system.
 * Successful in **logging** the data from ble device to local system.
 * Tried programming the wiced sense tag using wiced sense sdk. Understood the method of **firmware recovery**.
 * Started work on progress presentation.
+
+### Work done for the period 28/06/2016 to 7/07/2016
+***
+* Modified the cylon code to get the data into csv format.
+* Logged the data that is converted into **csv format** into a csv file.
+* Understood the procedure to push the data from csv file into **mySQL database**.
+* After testing this method we came to know that this method was not efficient and had data loss.
+* Searched for other methods for taking the data into database. Used **'querystring'** module in node js for formatting URL query strings.
+* Studied about cylon http api to send data over url to database.
+* Succeeded in getting the data dynamically into the database directly from the cylon code.
+* **Calculated the formulas** to convert the data from the sensors into a meaningful form. For eg. converted the x,y,z values from the magnetometer into angle. So that the compass can be rotated by that amount of degrees.
+* Implemented communication between 2 Xbee modules.
+* Programmed firebird 5 for the speed control task using pwm.
+* Added **Xbee communication** to that code so that the bot can be triggered from cylon to reduce speed if it crosses a particular limit.
+* Installed **serialport** library for **node js**. Established communication between cylon js and firebird 5 using Xbee.
