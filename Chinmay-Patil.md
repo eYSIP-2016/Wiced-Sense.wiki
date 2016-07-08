@@ -13,7 +13,7 @@ a **persistent usb stick** for any operating system.
 * Tried programming the wiced sense tag using wiced sense sdk. Understood the method of **firmware recovery**.
 * Started work on progress presentation.
 
-### Work done for the period 28/06/2016 to 7/07/2016
+### Work done for the period 28/06/2016 to 6/07/2016
 ***
 * Modified the cylon code to get the data into csv format.
 * Logged the data that is converted into **csv format** into a csv file.
@@ -27,3 +27,10 @@ a **persistent usb stick** for any operating system.
 * Programmed firebird 5 for the speed control task using pwm.
 * Added **Xbee communication** to that code so that the bot can be triggered from cylon to reduce speed if it crosses a particular limit.
 * Installed **serialport** library for **node js**. Established communication between cylon js and firebird 5 using Xbee.
+
+### Work done on 7/07/16
+***
+* Took data samples for acceleration of firebird 5 by placing smart-phone on it and logging the data in csv.
+* Plotted the data acquired in matlab for x,y and z axis.
+* Used **cumtrapz** function ( Cumulative trapezoidal numerical integration ) to get velocity from the acceleration samples.
+* Searched for the method to get the proper output for the velocity of the robot.
