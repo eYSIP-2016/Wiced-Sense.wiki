@@ -31,6 +31,17 @@ a **persistent usb stick** for any operating system.
 ### Work done on 7/07/16
 ***
 * Took data samples for acceleration of firebird 5 by placing smart-phone on it and logging the data in csv.
-* Plotted the data acquired in matlab for x,y and z axis.
+* Plotted the data in **matlab** for x,y and z axis.
 * Used **cumtrapz** function ( Cumulative trapezoidal numerical integration ) to get velocity from the acceleration samples.
 * Searched for the method to get the proper output for the velocity of the robot.
+
+### Work done on 8/07/16
+***
+* Discussed with mentors about the problem regarding finding the velocity.
+* Read different documents for getting smooth output for velocity.
+* Used abs function to get modulus of the obtained velocity and then passed it through low pass filter for approximating the results. The output is quite stable and needs to be tested for wiced.
+
+### Work done on 9/07/16
+***
+* Searched for different methods for area mapping.
+* Downloaded documents regarding area mapping and SLAM ( Self Localisation and Mapping ) and started reading the same.
