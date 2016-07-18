@@ -45,3 +45,16 @@ a **persistent usb stick** for any operating system.
 ***
 * Searched for different methods for area mapping.
 * Downloaded documents regarding area mapping and SLAM ( Self Localisation and Mapping ) and started reading the same.
+
+### Work done from 10/07/16 to 17/07/16
+***
+* Placed wiced on the firebird and logged the readings into a csv file.
+* Plotted the graph by the method mentioned above for this data. Repeated taking samples from the firebird some more times and plotting the graph.
+* Understood that accelerometer values drift after some time. So if the velocity is increased linearly the graph increases with respect to it, but if the velocity is decreased and brought to zero, the graph don't reach zero.
+* Tested the wiced values on bike by accelerating it for some time, then keeping the velocity constant on 40km/hr and then decelerating. Similar graph with drift is observed.
+* Searched for methods for reducing the drift caused in accelerometer readings. Combining the gyrometer values with the accelerometer can reduce the drift.
+* Programmed the firebird to follow a white line using PID. Created a maze of white line to test the algorithm. Adjusted the constants of PID to make the firebird follow the line in best possible way.
+* Written a code to get the distance traveled by the firebird from the position encoders.
+* Took readings from the encoders on the PC and compared it with actual length.
+* Written a code in node js to parse the data received and convert the hex values into string.
+* Made a document on BLE and uploaded it on git.
